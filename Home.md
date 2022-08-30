@@ -67,3 +67,21 @@
 ### CTRL + A : untuk pindah cursor ke awal baris
 
 ![](https://github.com/Angga6699/Tugas-6/blob/main/VirtualBox_Klon%20Angga_30_08_2022_12_28_00.png)
+
+### CTRL + E : untuk pindah cursor ke akhir baris
+
+![](https://github.com/Angga6699/Tugas-6/blob/main/VirtualBox_Klon%20Angga_30_08_2022_12_28_39.png)
+
+### 8. Take Contents from another file
+
+![](https://github.com/Angga6699/Tugas-6/blob/main/VirtualBox_Klon%20Angga_30_08_2022_12_30_03.png)
+
+### keterangan : kalau kita lihat disini saya memilik file bernama index.html di dalam directory dumbways.id. Sekarang kita akan coba untuk mengambil isi ### dari file index.html tersebut ke dalam file README.MD kita.
+
+### CTRL + R : untuk mengambil isi dari suatu file
+
+![](https://github.com/Angga6699/Tugas-6/blob/main/VirtualBox_Klon%20Angga_30_08_2022_12_30_24.png)
+
+### keterangan : masukan lokasi yang sesuai dengan file yang isinya ingin kalian ambil
+
+![](https://github.com/Angga6699/Tugas-6/blob/main/VirtualBox_Klon%20Angga_30_08_2022_12_31_03.png)
