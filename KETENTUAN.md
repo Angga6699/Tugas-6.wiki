@@ -1,4 +1,4 @@
-# Buat sebuah file bash sederhana yang bertugas untuk update dan upgrade sistem
+# Buat sebuah file bash yang bertugas untuk update dan upgrade sistem
 
 ### KEtik Perintah : 
 ### nano filebash1.sh
@@ -32,7 +32,8 @@
 
 ![](https://github.com/Angga6699/Tugas-6/blob/main/VirtualBox_Klon%20Angga_30_08_2022_13_15_04.png)
 
-# Kemudian Dicek Apakah Sudah Terbuat firewall port 22, 80, 443
+## Kemudian Dicek Apakah Sudah Terbuat firewall port 22, 80, 443
+
 ### Dengan Verbose
 
 ## Ketik Perintah Sebagai Berikut : 
