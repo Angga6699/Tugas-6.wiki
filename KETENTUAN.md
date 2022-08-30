@@ -22,3 +22,21 @@
 
 ![](https://github.com/Angga6699/Tugas-6/blob/main/VirtualBox_Klon%20Angga_30_08_2022_13_07_25.png)
 
+# Buat sebuah file bash yang bertugas untuk membuat firewall port 22, 80 dan 443
+
+### Kemudian Jalankan file bash yang Tadi Dibuat
+
+![](https://github.com/Angga6699/Tugas-6/blob/main/VirtualBox_Klon%20Angga_30_08_2022_13_14_06.png)
+
+![](https://github.com/Angga6699/Tugas-6/blob/main/VirtualBox_Klon%20Angga_30_08_2022_13_14_12.png)
+
+![](https://github.com/Angga6699/Tugas-6/blob/main/VirtualBox_Klon%20Angga_30_08_2022_13_15_04.png)
+
+# Kemudian Dicek Apakah Sudah Terbuat firewall port 22, 80, 443
+### Dengan Verbose
+
+## Ketik Perintah Sebagai Berikut : 
+
+### ufw verbose
+
+![](https://github.com/Angga6699/Tugas-6/blob/main/VirtualBox_Klon%20Angga_30_08_2022_13_15_30.png)
