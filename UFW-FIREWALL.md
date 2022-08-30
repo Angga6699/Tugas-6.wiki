@@ -10,10 +10,42 @@
 
 ### Tanpa firewall dapat membuat perangkat komputer memiliki akses terbuka, yang memungkinkan siapa saja dapat memegang kendali atas komputer dan jaringan pribadi. Peretas dapat melakukan pencurian data pribadi atau menghapus data tersebut.
 
-## Ufw Installation
+## 1.Ufw Installation
 
 ### Untuk melakukan Instalasi kalian bisa menggunakan perintah dibawah ini.
 
-### sudo apt install ufw
+### apt install ufw
 
 ![](https://github.com/Angga6699/Tugas-6/blob/main/VirtualBox_Klon%20Angga_30_08_2022_12_49_57.png)
+
+### 2.ufw deny incoming
+
+### ufw default deny incoming
+
+![](https://github.com/Angga6699/Tugas-6/blob/main/VirtualBox_Klon%20Angga_30_08_2022_12_50_51.png)
+
+### memblokir semua akses yang masuk
+
+### 3.ufw allow outgoing
+
+### ufw default allow outgoing
+
+![](https://github.com/Angga6699/Tugas-6/blob/main/VirtualBox_Klon%20Angga_30_08_2022_12_51_24.png)
+
+### membuka semua akses yang keluar
+
+### 4.ufw app list
+
+### ufw app list
+
+![](https://github.com/Angga6699/Tugas-6/blob/main/VirtualBox_Klon%20Angga_30_08_2022_12_51_43.png)
+
+### untuk menampilkan aplikasi yang didukung oleh ufw pada server
+
+### 5.ufw allow nginx
+
+### ufw allow "Nginx Full"
+
+![](https://github.com/Angga6699/Tugas-6/blob/main/VirtualBox_Klon%20Angga_30_08_2022_12_52_21.png)
+
+### untuk mengizinkan akses dari luar ke dalam untuk aplikasi nginx
