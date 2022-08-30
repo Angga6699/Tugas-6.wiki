@@ -76,7 +76,7 @@
 
 ![](https://github.com/Angga6699/Tugas-6/blob/main/VirtualBox_Klon%20Angga_30_08_2022_12_30_03.png)
 
-### keterangan : kalau kita lihat disini saya memilik file bernama index.html di dalam directory dumbways.id. Sekarang kita akan coba untuk mengambil isi ### dari file index.html tersebut ke dalam file README.MD kita.
+### keterangan : kalau kita lihat disini saya memilik file bernama index.html di dalam directory dumbways.id. Sekarang kita akan coba untuk mengambil isi dari file index.html tersebut ke dalam file README.MD kita.
 
 ### CTRL + R : untuk mengambil isi dari suatu file
 
