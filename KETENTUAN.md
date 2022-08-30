@@ -1,4 +1,4 @@
-# Buat sebuah file bash yang bertugas untuk update dan upgrade sistem
+## Buat sebuah file bash yang bertugas untuk update dan upgrade sistem
 
 ### KEtik Perintah : 
 ### nano filebash1.sh
