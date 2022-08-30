@@ -60,7 +60,7 @@
 
 ### 7.ufw allow/tcp
 
-### TCP/IP adalah standar komunikasi data yang digunakan oleh komunitas internet dalam proses tukar-menukar data dari satu komputer ke komputer lain di ### dalam jaringan Internet.
+### TCP/IP adalah standar komunikasi data yang digunakan oleh komunitas internet dalam proses tukar-menukar data dari satu komputer ke komputer lain didalam jaringan Internet.
 
 ### Contoh :
 
@@ -74,7 +74,7 @@
 
 ### 8.ufw allow/udp
 
-### UDP adalah kepanjangan dari User Datagram Protocol. Salah satu protocol yang menjadi lapisan transport TCP/IP sehingga mendukung atau memungkinkan ### terjadinya komunikasi yang tidak andal (unreliable), tanpa adanya koneksi antar host jaringan yang menggunakan TCP/IP.
+### UDP adalah kepanjangan dari User Datagram Protocol. Salah satu protocol yang menjadi lapisan transport TCP/IP sehingga mendukung atau memungkinkan terjadinya komunikasi yang tidak andal (unreliable), tanpa adanya koneksi antar host jaringan yang menggunakan TCP/IP.
 
 ### Contoh :
 
